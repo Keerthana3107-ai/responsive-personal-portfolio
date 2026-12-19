@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="python-calculator visual preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111216"/>
+      <stop offset="100%" stop-color="#090a0d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2d680"/>
+      <stop offset="100%" stop-color="#b38e24"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#14161c" stroke="#d4af37" stroke-opacity="0.25"/>
+  <rect x="28" y="24" width="584" height="40" rx="14" fill="#1a1c24"/>
+  <circle cx="52" cy="44" r="5" fill="#d4af37" fill-opacity="0.7"/>
+  <circle cx="70" cy="44" r="5" fill="#a5a7b4" fill-opacity="0.35"/>
+  <circle cx="88" cy="44" r="5" fill="#a5a7b4" fill-opacity="0.35"/>
+  <text x="116" y="48" font-family="monospace" font-size="12" fill="#a5a7b4">python-calculator</text>
+
+  <!-- Calculator card -->
+  <rect x="170" y="84" width="300" height="196" rx="12" fill="#0f1116" stroke="#d4af37" stroke-opacity="0.35"/>
+  <rect x="192" y="102" width="256" height="36" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="206" y="125" font-family="monospace" font-size="12" fill="#a5a7b4">First Number</text>
+  <rect x="192" y="148" width="256" height="36" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="206" y="171" font-family="monospace" font-size="12" fill="#a5a7b4">Second Number</text>
+  <rect x="192" y="194" width="144" height="34" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="206" y="216" font-family="system-ui, sans-serif" font-size="11.5" fill="#f7f7f8">+  -  &#215;  &#247;</text>
+  <rect x="348" y="194" width="100" height="34" rx="6" fill="url(#gold)"/>
+  <text x="398" y="216" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0a0a0d">CALCULATE</text>
+  <text x="192" y="258" font-family="monospace" font-size="12" fill="#e8c766">Result Output Display</text>
+
+  <text x="48" y="314" font-family="monospace" font-size="11.5" fill="#7d808f">Python • HTML</text>
+  <text x="588" y="314" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#7d808f">Screenshot Placeholder</text>
+</svg>

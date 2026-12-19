@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Dynamic-Weather-App visual preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111216"/>
+      <stop offset="100%" stop-color="#090a0d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2d680"/>
+      <stop offset="100%" stop-color="#b38e24"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#14161c" stroke="#d4af37" stroke-opacity="0.25"/>
+  <rect x="28" y="24" width="584" height="40" rx="14" fill="#1a1c24"/>
+  <circle cx="52" cy="44" r="5" fill="#d4af37" fill-opacity="0.7"/>
+  <circle cx="70" cy="44" r="5" fill="#a5a7b4" fill-opacity="0.35"/>
+  <circle cx="88" cy="44" r="5" fill="#a5a7b4" fill-opacity="0.35"/>
+  <text x="116" y="48" font-family="monospace" font-size="12" fill="#a5a7b4">Dynamic-Weather-App / AeroWeather VoiceGuard</text>
+
+  <!-- Main weather panel -->
+  <rect x="48" y="84" width="330" height="196" rx="10" fill="#0f1116" stroke="#d4af37" stroke-opacity="0.35"/>
+  <text x="68" y="112" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#e8c766">LIVE WEATHER &amp; VOICE SEARCH</text>
+  <circle cx="116" cy="176" r="28" fill="url(#gold)" fill-opacity="0.85"/>
+  <rect x="108" y="184" width="60" height="24" rx="12" fill="#e6e8f0" fill-opacity="0.9"/>
+  <text x="200" y="176" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#f7f7f8">28&#176;C</text>
+  <text x="200" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#a5a7b4">Humidity • Wind • Clouds</text>
+  <rect x="68" y="232" width="288" height="28" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="84" y="250" font-family="system-ui, sans-serif" font-size="11" fill="#a5a7b4">City Search + Voice Input</text>
+
+  <!-- Alert panel -->
+  <rect x="394" y="84" width="198" height="196" rx="10" fill="#0f1116" stroke="#282b36"/>
+  <text x="412" y="112" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#e8c766">WEATHER ALERTS</text>
+  <rect x="412" y="130" width="162" height="36" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="424" y="152" font-family="monospace" font-size="10.5" fill="#f7f7f8">2H • 1H • 30M Alerts</text>
+  <rect x="412" y="176" width="162" height="36" rx="6" fill="#171920" stroke="#282b36"/>
+  <text x="424" y="198" font-family="monospace" font-size="10.5" fill="#d4af37">Voice Notifications</text>
+  <rect x="412" y="224" width="162" height="36" rx="6" fill="url(#gold)"/>
+  <text x="493" y="246" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0a0a0d">LIVE DEPLOYMENT</text>
+
+  <text x="48" y="314" font-family="monospace" font-size="11.5" fill="#7d808f">HTML • CSS • JavaScript</text>
+  <text x="588" y="314" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#7d808f">Screenshot Placeholder</text>
+</svg>
